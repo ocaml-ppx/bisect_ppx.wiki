@@ -1,10 +1,10 @@
 #### Technical
 
-- major – Consider syntax highlighting for HTML, with an optional dependency. **saving for later**
+- major – Consider syntax highlighting for HTML, with an optional dependency. **for later**
 - minor – Insert points after `|>`: `e1 |> (* point *) e2` – ready.
 - minor – Change how points are labeled (which are bindings, which are functions, etc).
 - ~~minor – Test if instrumentation converts typing from `'a` to `'_a`.~~
-- minor – Change the `combine-expr` expressions 1 and 2 so that they don't produce the same output.
+- minor – Change the `combine-expr` expressions 1 and 2 so that they don't produce the same output. **for later**
 
 #### Packaging
 
