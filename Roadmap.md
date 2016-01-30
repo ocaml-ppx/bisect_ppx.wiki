@@ -16,10 +16,10 @@
 
 #### Docs
 
-- major – Add sample Ocamlbuild plugin. For bonus points, also use it in `myocamlbuild.ml`.
-- major – New `README.md`.
+- ~~major – Add sample Ocamlbuild plugin. For bonus points, also use it in `myocamlbuild.ml`~~.
+- ~~major – New `README.md`~~.
 - ~~major – Create new manual~~.
-- major – Create GitHub Pages page, including the new manual and self-generated coverage reports.
-- major – Submit coverage reports to coveralls.io and include a badge. Link to ocveralls.
-- minor – Delete old demos. Bisect_ppx is now its own demo.
+- ~~major – Create GitHub Pages page, including the new manual and self-generated coverage reports~~.
+- ~~major – Submit coverage reports to coveralls.io and include a badge. Link to ocveralls~~.
+- ~~minor – Delete old demos. Bisect_ppx is now its own demo~~.
 - minor – Make the GitHub releases page look nice. Do we need to include anything in a GitHub release besides the source code?
