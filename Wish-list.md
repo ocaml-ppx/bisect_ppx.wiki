@@ -1,2 +1,3 @@
+- Increase coverage of Bisect_ppx.
 - Syntax highlighting: make `higlo` and/or `camlhighlight` into optional dependencies, highlight lines using GitHub colors (because we know they work).
 - Check interaction between Bisect_ppx and inline testing frameworks such as qtest and pa_ounit. Ideally, test cases shouldn't be instrumented.
