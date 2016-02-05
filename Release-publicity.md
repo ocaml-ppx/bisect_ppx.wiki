@@ -1,0 +1,13 @@
+- [ ] Post on OCaml mailing
+- [ ] Post to Show HN.
+- [ ] "OCaml+Bisect_ppx+ocveralls" example on https://coveralls.zendesk.com/hc/en-us
+- [ ] Respond to https://twitter.com/hammer_lab/status/572934491280314368 and drop a note to https://codecov.io
+- [ ] Links changed
+  - [ ] https://mirage.io/wiki/coverage
+  - [ ] https://github.com/sagotch/ocveralls/pull/13
+- [ ] See if we can request an update blog post http://simonjbeaumont.com/posts/coverage-docgen/
+- [ ] http://www.hammerlab.org/2015/03/04/creating-ocaml-code-coverage-reports-for-ketrew/ maybe with an update as to why it was forked. 
+- [ ] test integration with 
+  - [ ] ppx_inline_test 
+  - [ ] qtest inline tests.
+
