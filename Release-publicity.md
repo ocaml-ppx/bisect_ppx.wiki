@@ -5,6 +5,7 @@
 - [ ] Links changed
   - [ ] https://mirage.io/wiki/coverage
   - [ ] https://github.com/sagotch/ocveralls/pull/13
+  - [ ] https://github.com/simonjbeaumont/ocaml-travis-coveralls
 - [ ] See if we can request an update blog post http://simonjbeaumont.com/posts/coverage-docgen/
 - [ ] http://www.hammerlab.org/2015/03/04/creating-ocaml-code-coverage-reports-for-ketrew/ maybe with an update as to why it was forked. 
 - [ ] test integration with 
