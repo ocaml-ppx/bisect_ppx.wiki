@@ -1,7 +1,7 @@
 - [ ] Post on OCaml mailing
 - [ ] Post to Show HN.
 - [ ] "OCaml+Bisect_ppx+ocveralls" example on https://coveralls.zendesk.com/hc/en-us
-- [ ] Respond to https://twitter.com/hammer_lab/status/572934491280314368 and drop a note to https://codecov.io
+- [ ] Respond to https://twitter.com/hammer_lab/status/572934491280314368 and drop a note to https://codecov.io *Should probably only be done after we investigate and/or test submitting to Codecov*
 - [ ] Links changed
   - [ ] https://mirage.io/wiki/coverage
   - [ ] https://github.com/sagotch/ocveralls/pull/13
