@@ -1,3 +1,5 @@
+## Items
+
 - [ ] Post on OCaml mailing
 - [ ] Post to Show HN.
 - [ ] "OCaml+Bisect_ppx+ocveralls" example on https://coveralls.zendesk.com/hc/en-us
@@ -12,3 +14,39 @@
   - [ ] ppx_inline_test 
   - [ ] qtest inline tests.
 
+## Mailing list announcement draft
+
+```
+Hello,
+
+We would like to announce the release of Bisect_ppx 1.0.0, a coverage tool for
+OCaml:
+
+  https://github.com/rleonid/bisect_ppx
+
+
+You can see a live example of a coverage report here:
+
+  http://rleonid.github.io/bisect_ppx/coverage/
+
+
+Bisect_ppx is a fork of the original Bisect by Xavier Clerc, with extensive
+further development. Differences from Bisect, and from earlier versions of
+Bisect_ppx, include:
+
+- nicer and more legible HTML reports,
+- more thorough instrumentation, now including nested functions and or-patterns,
+- improved compatibility with other PPX rewriters,
+- an Ocamlbuild plugin, and
+- many bugfixes, usage, performance, and documentation improvements.
+
+
+Bisect_ppx was originally forked to update and maintain Bisect's PPX mode, with
+the OCaml community moving to PPX. Bisect_ppx does not have Bisect's Camlp4
+dependency. We do not believe that the original Bisect is being actively
+maintained.
+
+
+Regards,
+Anton & Leonid
+```
