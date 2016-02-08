@@ -1,5 +1,6 @@
 ## Items
 
+- [ ] Update README page with projects using Bisect_ppx.
 - [ ] Post on OCaml mailing
 - [ ] Post to Show HN.
 - [ ] "OCaml+Bisect_ppx+ocveralls" example on https://coveralls.zendesk.com/hc/en-us
