@@ -30,6 +30,9 @@ You can see a live example of a coverage report here:
 
   http://rleonid.github.io/bisect_ppx/coverage/
 
+Reports can also be submitted to Coveralls.io using ocveralls [1]. See an
+example here [2].
+
 
 Bisect_ppx is a fork of the original Bisect by Xavier Clerc, with extensive
 further development. Differences from Bisect, and from earlier versions of
@@ -50,4 +53,8 @@ maintained.
 
 Regards,
 Anton & Leonid
+
+
+[1]: https://github.com/sagotch/ocveralls
+[2]: https://coveralls.io/builds/4913198/source?filename=src%2Fsyntax%2FinstrumentPpx.ml
 ```
